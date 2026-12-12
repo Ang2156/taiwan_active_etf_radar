@@ -1,426 +1,87 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
-  "previousDate": "2026-12-10",
-  "generatedAt": "2026-12-11T03:45:38+00:00",
-  "fundCount": 3,
-  "holdingCount": 107,
+  "date": "2026-12-12",
+  "previousDate": "2026-12-11",
+  "generatedAt": "2026-12-12T03:39:20+00:00",
+  "fundCount": 2,
+  "holdingCount": 60,
   "funds": [
-    {
-      "code": "00980A",
-      "name": "主動野村臺灣優選",
-      "issuer": "野村投信",
-      "source": "https://www.nomurafunds.com.tw/API/ETFAPI/api/Fund/GetFundAssets",
-      "date": "2026-12-10",
-      "holdingCount": 47,
-      "holdings": [
-        {
-          "symbol": "2330",
-          "name": "台灣積體電路製造",
-          "shares": 753000,
-          "weight": 10.25,
-          "industry": ""
-        },
-        {
-          "symbol": "2454",
-          "name": "聯發科技",
-          "shares": 265000,
-          "weight": 6.48,
-          "industry": ""
-        },
-        {
-          "symbol": "2383",
-          "name": "台光電子材料",
-          "shares": 233000,
-          "weight": 5.96,
-          "industry": ""
-        },
-        {
-          "symbol": "1303",
-          "name": "南亞塑膠工業",
-          "shares": 2900000,
-          "weight": 4.62,
-          "industry": ""
-        },
-        {
-          "symbol": "2059",
-          "name": "川湖科技",
-          "shares": 84000,
-          "weight": 3.53,
-          "industry": ""
-        },
-        {
-          "symbol": "6213",
-          "name": "聯茂電子",
-          "shares": 969000,
-          "weight": 3.21,
-          "industry": ""
-        },
-        {
-          "symbol": "3653",
-          "name": "健策精密工業",
-          "shares": 96000,
-          "weight": 3.16,
-          "industry": ""
-        },
-        {
-          "symbol": "3037",
-          "name": "欣興電子",
-          "shares": 725000,
-          "weight": 3.14,
-          "industry": ""
-        },
-        {
-          "symbol": "2317",
-          "name": "鴻海精密工業",
-          "shares": 2108000,
-          "weight": 2.9,
-          "industry": ""
-        },
-        {
-          "symbol": "2308",
-          "name": "台達電子工業",
-          "shares": 404000,
-          "weight": 2.72,
-          "industry": ""
-        },
-        {
-          "symbol": "3711",
-          "name": "日月光投資控股",
-          "shares": 771000,
-          "weight": 2.66,
-          "industry": ""
-        },
-        {
-          "symbol": "3044",
-          "name": "健鼎科技",
-          "shares": 785000,
-          "weight": 2.62,
-          "industry": ""
-        },
-        {
-          "symbol": "3017",
-          "name": "奇鋐科技",
-          "shares": 157000,
-          "weight": 2.57,
-          "industry": ""
-        },
-        {
-          "symbol": "3443",
-          "name": "創意電子",
-          "shares": 59000,
-          "weight": 2.5,
-          "industry": ""
-        },
-        {
-          "symbol": "2408",
-          "name": "南亞科技",
-          "shares": 1028000,
-          "weight": 2.15,
-          "industry": ""
-        },
-        {
-          "symbol": "2368",
-          "name": "金像電子（股）公司",
-          "shares": 431000,
-          "weight": 2,
-          "industry": ""
-        },
-        {
-          "symbol": "3008",
-          "name": "大立光電",
-          "shares": 69000,
-          "weight": 1.9,
-          "industry": ""
-        },
-        {
-          "symbol": "3081",
-          "name": "聯亞光電工業",
-          "shares": 163600,
-          "weight": 1.78,
-          "industry": ""
-        },
-        {
-          "symbol": "3231",
-          "name": "緯創資通",
-          "shares": 1763000,
-          "weight": 1.78,
-          "industry": ""
-        },
-        {
-          "symbol": "5274",
-          "name": "信驊科技",
-          "shares": 21300,
-          "weight": 1.64,
-          "industry": ""
-        },
-        {
-          "symbol": "2891",
-          "name": "中國信託金融控股",
-          "shares": 4151000,
-          "weight": 1.61,
-          "industry": ""
-        },
-        {
-          "symbol": "7769",
-          "name": "鴻勁精密",
-          "shares": 75000,
-          "weight": 1.48,
-          "industry": ""
-        },
-        {
-          "symbol": "2344",
-          "name": "華邦電子",
-          "shares": 2057000,
-          "weight": 1.45,
-          "industry": ""
-        },
-        {
-          "symbol": "6223",
-          "name": "旺矽科技",
-          "shares": 49000,
-          "weight": 1.4,
-          "industry": ""
-        },
-        {
-          "symbol": "2382",
-          "name": "廣達電腦",
-          "shares": 791000,
-          "weight": 1.37,
-          "industry": ""
-        },
-        {
-          "symbol": "6274",
-          "name": "台燿科技",
-          "shares": 314000,
-          "weight": 1.34,
-          "industry": ""
-        },
-        {
-          "symbol": "2884",
-          "name": "玉山金融控股",
-          "shares": 5156622,
-          "weight": 1.32,
-          "industry": ""
-        },
-        {
-          "symbol": "2303",
-          "name": "聯華電子",
-          "shares": 2279000,
-          "weight": 1.29,
-          "industry": ""
-        },
-        {
-          "symbol": "3189",
-          "name": "景碩科技",
-          "shares": 410000,
-          "weight": 1.26,
-          "industry": ""
-        },
-        {
-          "symbol": "2376",
-          "name": "技嘉科技",
-          "shares": 739000,
-          "weight": 1.12,
-          "industry": ""
-        },
-        {
-          "symbol": "2345",
-          "name": "智邦科技",
-          "shares": 100000,
-          "weight": 1.09,
-          "industry": ""
-        },
-        {
-          "symbol": "8046",
-          "name": "南亞電路板",
-          "shares": 251000,
-          "weight": 0.99,
-          "industry": ""
-        },
-        {
-          "symbol": "3036",
-          "name": "文曄科技",
-          "shares": 906000,
-          "weight": 0.98,
-          "industry": ""
-        },
-        {
-          "symbol": "3026",
-          "name": "禾伸堂企業",
-          "shares": 381000,
-          "weight": 0.96,
-          "industry": ""
-        },
-        {
-          "symbol": "3529",
-          "name": "力旺電子",
-          "shares": 39000,
-          "weight": 0.81,
-          "industry": ""
-        },
-        {
-          "symbol": "2360",
-          "name": "致茂電子",
-          "shares": 110000,
-          "weight": 0.79,
-          "industry": ""
-        },
-        {
-          "symbol": "2327",
-          "name": "國巨",
-          "shares": 320000,
-          "weight": 0.76,
-          "industry": ""
-        },
-        {
-          "symbol": "6669",
-          "name": "緯穎科技服務",
-          "shares": 80105,
-          "weight": 0.76,
-          "industry": ""
-        },
-        {
-          "symbol": "6515",
-          "name": "穎崴科技",
-          "shares": 33000,
-          "weight": 0.75,
-          "industry": ""
-        },
-        {
-          "symbol": "8299",
-          "name": "群聯電子",
-          "shares": 66000,
-          "weight": 0.71,
-          "industry": ""
-        },
-        {
-          "symbol": "3264",
-          "name": "欣銓科技",
-          "shares": 650000,
-          "weight": 0.67,
-          "industry": ""
-        },
-        {
-          "symbol": "3665",
-          "name": "貿聯控股（BizLink Holding In",
-          "shares": 70336,
-          "weight": 0.65,
-          "industry": ""
-        },
-        {
-          "symbol": "3293",
-          "name": "鈊象電子",
-          "shares": 110000,
-          "weight": 0.58,
-          "industry": ""
-        },
-        {
-          "symbol": "7751",
-          "name": "竑騰科技",
-          "shares": 91000,
-          "weight": 0.55,
-          "industry": ""
-        },
-        {
-          "symbol": "6805",
-          "name": "富世達",
-          "shares": 54000,
-          "weight": 0.54,
-          "industry": ""
-        },
-        {
-          "symbol": "8996",
-          "name": "高力熱處理工業",
-          "shares": 58000,
-          "weight": 0.48,
-          "industry": ""
-        },
-        {
-          "symbol": "5904",
-          "name": "寶雅國際",
-          "shares": 209500,
-          "weight": 0.1,
-          "industry": ""
-        }
-      ]
-    },
     {
       "code": "00981A",
       "name": "主動統一台股增長",
       "issuer": "統一投信",
       "source": "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=49YTW",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "holdingCount": 50,
       "holdings": [
         {
           "symbol": "2330",
           "name": "台積電",
           "shares": 20216000,
-          "weight": 16.29,
+          "weight": 16.94,
           "industry": ""
         },
         {
           "symbol": "2454",
           "name": "聯發科",
-          "shares": 6012000,
-          "weight": 8.71,
+          "shares": 5673000,
+          "weight": 8.24,
           "industry": ""
         },
         {
           "symbol": "2383",
           "name": "台光電",
           "shares": 5432000,
-          "weight": 8.23,
+          "weight": 8.13,
           "industry": ""
         },
         {
           "symbol": "3017",
           "name": "奇鋐",
           "shares": 7732000,
-          "weight": 7.48,
+          "weight": 7.36,
           "industry": ""
         },
         {
           "symbol": "3711",
           "name": "日月光投控",
           "shares": 27417000,
-          "weight": 5.61,
+          "weight": 5.6,
           "industry": ""
         },
         {
           "symbol": "2345",
           "name": "智邦",
           "shares": 8363000,
-          "weight": 5.38,
+          "weight": 5.35,
           "industry": ""
         },
         {
           "symbol": "3037",
           "name": "欣興",
           "shares": 20843000,
-          "weight": 5.34,
+          "weight": 5.25,
           "industry": ""
         },
         {
           "symbol": "3653",
           "name": "健策",
           "shares": 2639000,
-          "weight": 5.14,
+          "weight": 5.19,
           "industry": ""
         },
         {
           "symbol": "6223",
           "name": "旺矽",
           "shares": 2813000,
-          "weight": 4.75,
+          "weight": 4.67,
           "industry": ""
         },
         {
           "symbol": "2327",
           "name": "國巨*",
           "shares": 23519000,
-          "weight": 3.3,
+          "weight": 3.24,
           "industry": ""
         },
         {
@@ -434,98 +95,98 @@
           "symbol": "3443",
           "name": "創意",
           "shares": 1224000,
-          "weight": 3.07,
+          "weight": 3.02,
           "industry": ""
         },
         {
           "symbol": "2368",
           "name": "金像電",
           "shares": 9220000,
-          "weight": 2.53,
+          "weight": 2.49,
           "industry": ""
         },
         {
           "symbol": "3665",
           "name": "貿聯-KY",
           "shares": 4539848,
-          "weight": 2.49,
+          "weight": 2.45,
           "industry": ""
         },
         {
           "symbol": "2303",
           "name": "聯電",
           "shares": 60392000,
-          "weight": 2.03,
+          "weight": 2.1,
           "industry": ""
         },
         {
           "symbol": "6274",
           "name": "台燿",
           "shares": 7342000,
-          "weight": 1.86,
+          "weight": 1.83,
           "industry": ""
         },
         {
           "symbol": "6805",
           "name": "富世達",
           "shares": 1877000,
-          "weight": 1.12,
+          "weight": 1.1,
           "industry": ""
         },
         {
           "symbol": "3189",
           "name": "景碩",
           "shares": 6155000,
-          "weight": 1.12,
+          "weight": 1.1,
           "industry": ""
         },
         {
           "symbol": "5274",
           "name": "信驊",
           "shares": 206900,
-          "weight": 0.94,
+          "weight": 0.92,
           "industry": ""
         },
         {
           "symbol": "6669",
           "name": "緯穎",
           "shares": 1582561,
-          "weight": 0.89,
+          "weight": 0.92,
           "industry": ""
         },
         {
           "symbol": "3231",
           "name": "緯創",
           "shares": 14258000,
-          "weight": 0.85,
+          "weight": 0.89,
           "industry": ""
         },
         {
           "symbol": "2449",
           "name": "京元電子",
           "shares": 7956450,
-          "weight": 0.55,
+          "weight": 0.54,
           "industry": ""
         },
         {
           "symbol": "8996",
           "name": "高力",
           "shares": 981000,
-          "weight": 0.48,
+          "weight": 0.5,
           "industry": ""
         },
         {
           "symbol": "6510",
           "name": "精測",
           "shares": 482000,
-          "weight": 0.44,
+          "weight": 0.43,
           "industry": ""
         },
         {
           "symbol": "2317",
           "name": "鴻海",
           "shares": 4637000,
-          "weight": 0.38,
+          "weight": 0.4,
           "industry": ""
         },
         {
@@ -560,7 +221,7 @@
           "symbol": "2618",
           "name": "長榮航",
           "shares": 11951000,
-          "weight": 0.2,
+          "weight": 0.21,
           "industry": ""
         },
         {
@@ -581,7 +242,7 @@
           "symbol": "6191",
           "name": "精成科",
           "shares": 3921000,
-          "weight": 0.11,
+          "weight": 0.12,
           "industry": ""
         },
         {
@@ -613,6 +274,13 @@
           "industry": ""
         },
         {
+          "symbol": "2002",
+          "name": "中鋼",
+          "shares": 5163000,
+          "weight": 0.04,
+          "industry": ""
+        },
+        {
           "symbol": "2313",
           "name": "華通",
           "shares": 501000,
@@ -623,13 +291,6 @@
           "symbol": "1590",
           "name": "亞德客-KY",
           "shares": 78000,
-          "weight": 0.03,
-          "industry": ""
-        },
-        {
-          "symbol": "2002",
-          "name": "中鋼",
-          "shares": 5163000,
           "weight": 0.03,
           "industry": ""
         },
@@ -710,77 +371,77 @@
       "name": "主動群益台灣強棒",
       "issuer": "群益投信",
       "source": "https://www.capitalfund.com.tw/etf/product/detail/399/portfolio",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "holdingCount": 10,
       "holdings": [
         {
           "symbol": "3105",
           "name": "穩懋",
           "shares": 7059000,
-          "weight": 9.95,
+          "weight": 9.8,
           "industry": ""
         },
         {
           "symbol": "2454",
           "name": "聯發科",
           "shares": 957000,
-          "weight": 9.06,
+          "weight": 9.1,
           "industry": ""
         },
         {
           "symbol": "2330",
           "name": "台積電",
           "shares": 1609000,
-          "weight": 8.47,
+          "weight": 8.82,
           "industry": ""
         },
         {
           "symbol": "6139",
           "name": "亞翔",
           "shares": 4018000,
-          "weight": 5.92,
+          "weight": 5.86,
           "industry": ""
         },
         {
           "symbol": "3491",
           "name": "昇達科",
           "shares": 1330000,
-          "weight": 5.16,
-          "industry": ""
-        },
-        {
-          "symbol": "6531",
-          "name": "愛普*",
-          "shares": 3300000,
-          "weight": 4.01,
+          "weight": 5.12,
           "industry": ""
         },
         {
           "symbol": "2383",
           "name": "台光電",
           "shares": 369000,
-          "weight": 3.66,
+          "weight": 3.61,
+          "industry": ""
+        },
+        {
+          "symbol": "6531",
+          "name": "愛普*",
+          "shares": 2942000,
+          "weight": 3.52,
           "industry": ""
         },
         {
           "symbol": "6223",
           "name": "旺矽",
           "shares": 301000,
-          "weight": 3.32,
+          "weight": 3.27,
           "industry": ""
         },
         {
           "symbol": "3017",
           "name": "奇鋐",
           "shares": 470000,
-          "weight": 2.97,
+          "weight": 2.93,
           "industry": ""
         },
         {
           "symbol": "3008",
           "name": "大立光",
           "shares": 270000,
-          "weight": 2.88,
+          "weight": 2.87,
           "industry": ""
         }
       ]
@@ -793,597 +454,636 @@
       "name": "愛普*",
       "industry": "",
       "action": "減持",
-      "sharesBefore": 4144000,
-      "sharesAfter": 3300000,
-      "shareChange": -844000,
-      "weightBefore": 5.1,
-      "weightAfter": 4.01,
-      "weightChange": -1.09
+      "sharesBefore": 3300000,
+      "sharesAfter": 2942000,
+      "shareChange": -358000,
+      "weightBefore": 4.01,
+      "weightAfter": 3.52,
+      "weightChange": -0.49
     },
     {
-      "fundCode": "00980A",
-      "symbol": "1303",
-      "name": "南亞塑膠工業",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 2900000,
-      "sharesAfter": 2900000,
-      "shareChange": 0,
-      "weightBefore": 4.52,
-      "weightAfter": 4.62,
-      "weightChange": 0.1
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2059",
-      "name": "川湖科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 84000,
-      "sharesAfter": 84000,
-      "shareChange": 0,
-      "weightBefore": 3.5,
-      "weightAfter": 3.53,
-      "weightChange": 0.03
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2308",
-      "name": "台達電子工業",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 404000,
-      "sharesAfter": 404000,
-      "shareChange": 0,
-      "weightBefore": 2.74,
-      "weightAfter": 2.72,
-      "weightChange": -0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2317",
-      "name": "鴻海精密工業",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 2108000,
-      "sharesAfter": 2108000,
-      "shareChange": 0,
-      "weightBefore": 2.96,
-      "weightAfter": 2.9,
-      "weightChange": -0.06
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2327",
-      "name": "國巨",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 320000,
-      "sharesAfter": 320000,
-      "shareChange": 0,
-      "weightBefore": 0.74,
-      "weightAfter": 0.76,
-      "weightChange": 0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2330",
-      "name": "台灣積體電路製造",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 753000,
-      "sharesAfter": 753000,
-      "shareChange": 0,
-      "weightBefore": 10.41,
-      "weightAfter": 10.25,
-      "weightChange": -0.16
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2344",
-      "name": "華邦電子",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 2057000,
-      "sharesAfter": 2057000,
-      "shareChange": 0,
-      "weightBefore": 1.46,
-      "weightAfter": 1.45,
-      "weightChange": -0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2345",
-      "name": "智邦科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 100000,
-      "sharesAfter": 100000,
-      "shareChange": 0,
-      "weightBefore": 1.08,
-      "weightAfter": 1.09,
-      "weightChange": 0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2360",
-      "name": "致茂電子",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 110000,
-      "sharesAfter": 110000,
-      "shareChange": 0,
-      "weightBefore": 0.81,
-      "weightAfter": 0.79,
-      "weightChange": -0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2368",
-      "name": "金像電子（股）公司",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 431000,
-      "sharesAfter": 431000,
-      "shareChange": 0,
-      "weightBefore": 2.09,
-      "weightAfter": 2,
-      "weightChange": -0.09
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2376",
-      "name": "技嘉科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 739000,
-      "sharesAfter": 739000,
-      "shareChange": 0,
-      "weightBefore": 1.19,
-      "weightAfter": 1.12,
-      "weightChange": -0.07
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2382",
-      "name": "廣達電腦",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 791000,
-      "sharesAfter": 791000,
-      "shareChange": 0,
-      "weightBefore": 1.39,
-      "weightAfter": 1.37,
-      "weightChange": -0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2383",
-      "name": "台光電子材料",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 233000,
-      "sharesAfter": 233000,
-      "shareChange": 0,
-      "weightBefore": 5.95,
-      "weightAfter": 5.96,
-      "weightChange": 0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "2408",
-      "name": "南亞科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 1028000,
-      "sharesAfter": 1028000,
-      "shareChange": 0,
-      "weightBefore": 2.11,
-      "weightAfter": 2.15,
-      "weightChange": 0.04
-    },
-    {
-      "fundCode": "00980A",
+      "fundCode": "00981A",
       "symbol": "2454",
-      "name": "聯發科技",
+      "name": "聯發科",
       "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 265000,
-      "sharesAfter": 265000,
-      "shareChange": 0,
-      "weightBefore": 6.23,
-      "weightAfter": 6.48,
-      "weightChange": 0.25
+      "action": "減持",
+      "sharesBefore": 6012000,
+      "sharesAfter": 5673000,
+      "shareChange": -339000,
+      "weightBefore": 8.71,
+      "weightAfter": 8.24,
+      "weightChange": -0.47
     },
     {
       "fundCode": "00980A",
       "symbol": "2884",
       "name": "玉山金融控股",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 5156622,
-      "sharesAfter": 5156622,
-      "shareChange": 0,
-      "weightBefore": 1.31,
-      "weightAfter": 1.32,
-      "weightChange": 0.01
+      "sharesAfter": 0,
+      "shareChange": -5156622,
+      "weightBefore": 1.32,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
       "symbol": "2891",
       "name": "中國信託金融控股",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 4151000,
-      "sharesAfter": 4151000,
-      "shareChange": 0,
-      "weightBefore": 1.64,
-      "weightAfter": 1.61,
-      "weightChange": -0.03
+      "sharesAfter": 0,
+      "shareChange": -4151000,
+      "weightBefore": 1.61,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
-      "symbol": "3008",
-      "name": "大立光電",
+      "symbol": "1303",
+      "name": "南亞塑膠工業",
       "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 69000,
-      "sharesAfter": 69000,
-      "shareChange": 0,
-      "weightBefore": 1.93,
-      "weightAfter": 1.9,
-      "weightChange": -0.03
+      "action": "退出",
+      "sharesBefore": 2900000,
+      "sharesAfter": 0,
+      "shareChange": -2900000,
+      "weightBefore": 4.62,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
-      "symbol": "3017",
-      "name": "奇鋐科技",
+      "symbol": "2303",
+      "name": "聯華電子",
       "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 157000,
-      "sharesAfter": 157000,
-      "shareChange": 0,
-      "weightBefore": 2.61,
-      "weightAfter": 2.57,
-      "weightChange": -0.04
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3026",
-      "name": "禾伸堂企業",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 381000,
-      "sharesAfter": 381000,
-      "shareChange": 0,
-      "weightBefore": 0.95,
-      "weightAfter": 0.96,
-      "weightChange": 0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3036",
-      "name": "文曄科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 906000,
-      "sharesAfter": 906000,
-      "shareChange": 0,
-      "weightBefore": 0.95,
-      "weightAfter": 0.98,
-      "weightChange": 0.03
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3037",
-      "name": "欣興電子",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 725000,
-      "sharesAfter": 725000,
-      "shareChange": 0,
-      "weightBefore": 3.17,
-      "weightAfter": 3.14,
-      "weightChange": -0.03
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3044",
-      "name": "健鼎科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 785000,
-      "sharesAfter": 785000,
-      "shareChange": 0,
-      "weightBefore": 2.73,
-      "weightAfter": 2.62,
-      "weightChange": -0.11
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3081",
-      "name": "聯亞光電工業",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 163600,
-      "sharesAfter": 163600,
-      "shareChange": 0,
-      "weightBefore": 1.81,
-      "weightAfter": 1.78,
-      "weightChange": -0.03
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3189",
-      "name": "景碩科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 410000,
-      "sharesAfter": 410000,
-      "shareChange": 0,
+      "action": "退出",
+      "sharesBefore": 2279000,
+      "sharesAfter": 0,
+      "shareChange": -2279000,
       "weightBefore": 1.29,
-      "weightAfter": 1.26,
-      "weightChange": -0.03
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2317",
+      "name": "鴻海精密工業",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 2108000,
+      "sharesAfter": 0,
+      "shareChange": -2108000,
+      "weightBefore": 2.9,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2344",
+      "name": "華邦電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 2057000,
+      "sharesAfter": 0,
+      "shareChange": -2057000,
+      "weightBefore": 1.45,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
       "symbol": "3231",
       "name": "緯創資通",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 1763000,
-      "sharesAfter": 1763000,
-      "shareChange": 0,
-      "weightBefore": 1.79,
-      "weightAfter": 1.78,
-      "weightChange": -0.01
+      "sharesAfter": 0,
+      "shareChange": -1763000,
+      "weightBefore": 1.78,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
-      "symbol": "3264",
-      "name": "欣銓科技",
+      "symbol": "2408",
+      "name": "南亞科技",
       "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 650000,
-      "sharesAfter": 650000,
-      "shareChange": 0,
-      "weightBefore": 0.65,
-      "weightAfter": 0.67,
-      "weightChange": 0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3293",
-      "name": "鈊象電子",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 110000,
-      "sharesAfter": 110000,
-      "shareChange": 0,
-      "weightBefore": 0.59,
-      "weightAfter": 0.58,
-      "weightChange": -0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3443",
-      "name": "創意電子",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 59000,
-      "sharesAfter": 59000,
-      "shareChange": 0,
-      "weightBefore": 2.58,
-      "weightAfter": 2.5,
-      "weightChange": -0.08
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3529",
-      "name": "力旺電子",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 39000,
-      "sharesAfter": 39000,
-      "shareChange": 0,
-      "weightBefore": 0.79,
-      "weightAfter": 0.81,
-      "weightChange": 0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3653",
-      "name": "健策精密工業",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 96000,
-      "sharesAfter": 96000,
-      "shareChange": 0,
-      "weightBefore": 2.9,
-      "weightAfter": 3.16,
-      "weightChange": 0.26
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3665",
-      "name": "貿聯控股（BizLink Holding In",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 70336,
-      "sharesAfter": 70336,
-      "shareChange": 0,
-      "weightBefore": 0.66,
-      "weightAfter": 0.65,
-      "weightChange": -0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "3711",
-      "name": "日月光投資控股",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 771000,
-      "sharesAfter": 771000,
-      "shareChange": 0,
-      "weightBefore": 2.65,
-      "weightAfter": 2.66,
-      "weightChange": 0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "5274",
-      "name": "信驊科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 21300,
-      "sharesAfter": 21300,
-      "shareChange": 0,
-      "weightBefore": 1.59,
-      "weightAfter": 1.64,
-      "weightChange": 0.05
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "5904",
-      "name": "寶雅國際",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 209500,
-      "sharesAfter": 209500,
-      "shareChange": 0,
-      "weightBefore": 0.09,
-      "weightAfter": 0.1,
-      "weightChange": 0.01
+      "action": "退出",
+      "sharesBefore": 1028000,
+      "sharesAfter": 0,
+      "shareChange": -1028000,
+      "weightBefore": 2.15,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
       "symbol": "6213",
       "name": "聯茂電子",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 969000,
-      "sharesAfter": 969000,
-      "shareChange": 0,
-      "weightBefore": 3.31,
-      "weightAfter": 3.21,
-      "weightChange": -0.1
+      "sharesAfter": 0,
+      "shareChange": -969000,
+      "weightBefore": 3.21,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
-      "symbol": "6223",
-      "name": "旺矽科技",
+      "symbol": "3036",
+      "name": "文曄科技",
       "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 49000,
-      "sharesAfter": 49000,
-      "shareChange": 0,
-      "weightBefore": 1.28,
-      "weightAfter": 1.4,
-      "weightChange": 0.12
+      "action": "退出",
+      "sharesBefore": 906000,
+      "sharesAfter": 0,
+      "shareChange": -906000,
+      "weightBefore": 0.98,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2382",
+      "name": "廣達電腦",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 791000,
+      "sharesAfter": 0,
+      "shareChange": -791000,
+      "weightBefore": 1.37,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3044",
+      "name": "健鼎科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 785000,
+      "sharesAfter": 0,
+      "shareChange": -785000,
+      "weightBefore": 2.62,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3711",
+      "name": "日月光投資控股",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 771000,
+      "sharesAfter": 0,
+      "shareChange": -771000,
+      "weightBefore": 2.66,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2330",
+      "name": "台灣積體電路製造",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 753000,
+      "sharesAfter": 0,
+      "shareChange": -753000,
+      "weightBefore": 10.25,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2376",
+      "name": "技嘉科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 739000,
+      "sharesAfter": 0,
+      "shareChange": -739000,
+      "weightBefore": 1.12,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3037",
+      "name": "欣興電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 725000,
+      "sharesAfter": 0,
+      "shareChange": -725000,
+      "weightBefore": 3.14,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3264",
+      "name": "欣銓科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 650000,
+      "sharesAfter": 0,
+      "shareChange": -650000,
+      "weightBefore": 0.67,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2368",
+      "name": "金像電子（股）公司",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 431000,
+      "sharesAfter": 0,
+      "shareChange": -431000,
+      "weightBefore": 2,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3189",
+      "name": "景碩科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 410000,
+      "sharesAfter": 0,
+      "shareChange": -410000,
+      "weightBefore": 1.26,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2308",
+      "name": "台達電子工業",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 404000,
+      "sharesAfter": 0,
+      "shareChange": -404000,
+      "weightBefore": 2.72,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3026",
+      "name": "禾伸堂企業",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 381000,
+      "sharesAfter": 0,
+      "shareChange": -381000,
+      "weightBefore": 0.96,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2327",
+      "name": "國巨",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 320000,
+      "sharesAfter": 0,
+      "shareChange": -320000,
+      "weightBefore": 0.76,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
       "symbol": "6274",
       "name": "台燿科技",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 314000,
-      "sharesAfter": 314000,
-      "shareChange": 0,
-      "weightBefore": 1.33,
-      "weightAfter": 1.34,
-      "weightChange": 0.01
+      "sharesAfter": 0,
+      "shareChange": -314000,
+      "weightBefore": 1.34,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
-      "symbol": "6515",
-      "name": "穎崴科技",
+      "symbol": "2454",
+      "name": "聯發科技",
       "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 33000,
-      "sharesAfter": 33000,
-      "shareChange": 0,
-      "weightBefore": 0.73,
-      "weightAfter": 0.75,
-      "weightChange": 0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "6669",
-      "name": "緯穎科技服務",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 80105,
-      "sharesAfter": 80105,
-      "shareChange": 0,
-      "weightBefore": 0.78,
-      "weightAfter": 0.76,
-      "weightChange": -0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "6805",
-      "name": "富世達",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 54000,
-      "sharesAfter": 54000,
-      "shareChange": 0,
-      "weightBefore": 0.55,
-      "weightAfter": 0.54,
-      "weightChange": -0.01
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "7751",
-      "name": "竑騰科技",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 91000,
-      "sharesAfter": 91000,
-      "shareChange": 0,
-      "weightBefore": 0.53,
-      "weightAfter": 0.55,
-      "weightChange": 0.02
-    },
-    {
-      "fundCode": "00980A",
-      "symbol": "7769",
-      "name": "鴻勁精密",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 75000,
-      "sharesAfter": 75000,
-      "shareChange": 0,
-      "weightBefore": 1.46,
-      "weightAfter": 1.48,
-      "weightChange": 0.02
+      "action": "退出",
+      "sharesBefore": 265000,
+      "sharesAfter": 0,
+      "shareChange": -265000,
+      "weightBefore": 6.48,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
       "symbol": "8046",
       "name": "南亞電路板",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 251000,
-      "sharesAfter": 251000,
-      "shareChange": 0,
-      "weightBefore": 1.06,
-      "weightAfter": 0.99,
-      "weightChange": -0.07
+      "sharesAfter": 0,
+      "shareChange": -251000,
+      "weightBefore": 0.99,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2383",
+      "name": "台光電子材料",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 233000,
+      "sharesAfter": 0,
+      "shareChange": -233000,
+      "weightBefore": 5.96,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "5904",
+      "name": "寶雅國際",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 209500,
+      "sharesAfter": 0,
+      "shareChange": -209500,
+      "weightBefore": 0.1,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3081",
+      "name": "聯亞光電工業",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 163600,
+      "sharesAfter": 0,
+      "shareChange": -163600,
+      "weightBefore": 1.78,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3017",
+      "name": "奇鋐科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 157000,
+      "sharesAfter": 0,
+      "shareChange": -157000,
+      "weightBefore": 2.57,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2360",
+      "name": "致茂電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 110000,
+      "sharesAfter": 0,
+      "shareChange": -110000,
+      "weightBefore": 0.79,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3293",
+      "name": "鈊象電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 110000,
+      "sharesAfter": 0,
+      "shareChange": -110000,
+      "weightBefore": 0.58,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2345",
+      "name": "智邦科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 100000,
+      "sharesAfter": 0,
+      "shareChange": -100000,
+      "weightBefore": 1.09,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3653",
+      "name": "健策精密工業",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 96000,
+      "sharesAfter": 0,
+      "shareChange": -96000,
+      "weightBefore": 3.16,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "7751",
+      "name": "竑騰科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 91000,
+      "sharesAfter": 0,
+      "shareChange": -91000,
+      "weightBefore": 0.55,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "2059",
+      "name": "川湖科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 84000,
+      "sharesAfter": 0,
+      "shareChange": -84000,
+      "weightBefore": 3.53,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "6669",
+      "name": "緯穎科技服務",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 80105,
+      "sharesAfter": 0,
+      "shareChange": -80105,
+      "weightBefore": 0.76,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "7769",
+      "name": "鴻勁精密",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 75000,
+      "sharesAfter": 0,
+      "shareChange": -75000,
+      "weightBefore": 1.48,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3665",
+      "name": "貿聯控股（BizLink Holding In",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 70336,
+      "sharesAfter": 0,
+      "shareChange": -70336,
+      "weightBefore": 0.65,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3008",
+      "name": "大立光電",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 69000,
+      "sharesAfter": 0,
+      "shareChange": -69000,
+      "weightBefore": 1.9,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "8299",
+      "name": "群聯電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 66000,
+      "sharesAfter": 0,
+      "shareChange": -66000,
+      "weightBefore": 0.71,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3443",
+      "name": "創意電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 59000,
+      "sharesAfter": 0,
+      "shareChange": -59000,
+      "weightBefore": 2.5,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00980A",
       "symbol": "8996",
       "name": "高力熱處理工業",
       "industry": "",
-      "action": "權重調整",
+      "action": "退出",
       "sharesBefore": 58000,
-      "sharesAfter": 58000,
-      "shareChange": 0,
-      "weightBefore": 0.46,
-      "weightAfter": 0.48,
-      "weightChange": 0.02
+      "sharesAfter": 0,
+      "shareChange": -58000,
+      "weightBefore": 0.48,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "6805",
+      "name": "富世達",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 54000,
+      "sharesAfter": 0,
+      "shareChange": -54000,
+      "weightBefore": 0.54,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "6223",
+      "name": "旺矽科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 49000,
+      "sharesAfter": 0,
+      "shareChange": -49000,
+      "weightBefore": 1.4,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "3529",
+      "name": "力旺電子",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 39000,
+      "sharesAfter": 0,
+      "shareChange": -39000,
+      "weightBefore": 0.81,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "6515",
+      "name": "穎崴科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 33000,
+      "sharesAfter": 0,
+      "shareChange": -33000,
+      "weightBefore": 0.75,
+      "weightAfter": null,
+      "weightChange": null
+    },
+    {
+      "fundCode": "00980A",
+      "symbol": "5274",
+      "name": "信驊科技",
+      "industry": "",
+      "action": "退出",
+      "sharesBefore": 21300,
+      "sharesAfter": 0,
+      "shareChange": -21300,
+      "weightBefore": 1.64,
+      "weightAfter": null,
+      "weightChange": null
     },
     {
       "fundCode": "00981A",
@@ -1394,22 +1094,22 @@
       "sharesBefore": 5163000,
       "sharesAfter": 5163000,
       "shareChange": 0,
-      "weightBefore": 0.04,
-      "weightAfter": 0.03,
-      "weightChange": -0.01
+      "weightBefore": 0.03,
+      "weightAfter": 0.04,
+      "weightChange": 0.01
     },
     {
       "fundCode": "00981A",
-      "symbol": "2308",
-      "name": "台達電",
+      "symbol": "2303",
+      "name": "聯電",
       "industry": "",
       "action": "權重調整",
-      "sharesBefore": 8106000,
-      "sharesAfter": 8106000,
+      "sharesBefore": 60392000,
+      "sharesAfter": 60392000,
       "shareChange": 0,
-      "weightBefore": 3.28,
-      "weightAfter": 3.23,
-      "weightChange": -0.05
+      "weightBefore": 2.03,
+      "weightAfter": 2.1,
+      "weightChange": 0.07
     },
     {
       "fundCode": "00981A",
@@ -1420,9 +1120,9 @@
       "sharesBefore": 4637000,
       "sharesAfter": 4637000,
       "shareChange": 0,
-      "weightBefore": 0.39,
-      "weightAfter": 0.38,
-      "weightChange": -0.01
+      "weightBefore": 0.38,
+      "weightAfter": 0.4,
+      "weightChange": 0.02
     },
     {
       "fundCode": "00981A",
@@ -1433,9 +1133,9 @@
       "sharesBefore": 23519000,
       "sharesAfter": 23519000,
       "shareChange": 0,
-      "weightBefore": 3.25,
-      "weightAfter": 3.3,
-      "weightChange": 0.05
+      "weightBefore": 3.3,
+      "weightAfter": 3.24,
+      "weightChange": -0.06
     },
     {
       "fundCode": "00981A",
@@ -1446,9 +1146,9 @@
       "sharesBefore": 20216000,
       "sharesAfter": 20216000,
       "shareChange": 0,
-      "weightBefore": 16.66,
-      "weightAfter": 16.29,
-      "weightChange": -0.37
+      "weightBefore": 16.29,
+      "weightAfter": 16.94,
+      "weightChange": 0.65
     },
     {
       "fundCode": "00981A",
@@ -1459,9 +1159,9 @@
       "sharesBefore": 8363000,
       "sharesAfter": 8363000,
       "shareChange": 0,
-      "weightBefore": 5.39,
-      "weightAfter": 5.38,
-      "weightChange": -0.01
+      "weightBefore": 5.38,
+      "weightAfter": 5.35,
+      "weightChange": -0.03
     },
     {
       "fundCode": "00981A",
@@ -1472,9 +1172,9 @@
       "sharesBefore": 9220000,
       "sharesAfter": 9220000,
       "shareChange": 0,
-      "weightBefore": 2.67,
-      "weightAfter": 2.53,
-      "weightChange": -0.14
+      "weightBefore": 2.53,
+      "weightAfter": 2.49,
+      "weightChange": -0.04
     },
     {
       "fundCode": "00981A",
@@ -1485,22 +1185,35 @@
       "sharesBefore": 5432000,
       "sharesAfter": 5432000,
       "shareChange": 0,
-      "weightBefore": 8.26,
-      "weightAfter": 8.23,
-      "weightChange": -0.03
+      "weightBefore": 8.23,
+      "weightAfter": 8.13,
+      "weightChange": -0.1
     },
     {
       "fundCode": "00981A",
-      "symbol": "2454",
-      "name": "聯發科",
+      "symbol": "2449",
+      "name": "京元電子",
       "industry": "",
       "action": "權重調整",
-      "sharesBefore": 6012000,
-      "sharesAfter": 6012000,
+      "sharesBefore": 7956450,
+      "sharesAfter": 7956450,
       "shareChange": 0,
-      "weightBefore": 8.42,
-      "weightAfter": 8.71,
-      "weightChange": 0.29
+      "weightBefore": 0.55,
+      "weightAfter": 0.54,
+      "weightChange": -0.01
+    },
+    {
+      "fundCode": "00981A",
+      "symbol": "2618",
+      "name": "長榮航",
+      "industry": "",
+      "action": "權重調整",
+      "sharesBefore": 11951000,
+      "sharesAfter": 11951000,
+      "shareChange": 0,
+      "weightBefore": 0.2,
+      "weightAfter": 0.21,
+      "weightChange": 0.01
     },
     {
       "fundCode": "00981A",
@@ -1511,9 +1224,9 @@
       "sharesBefore": 7732000,
       "sharesAfter": 7732000,
       "shareChange": 0,
-      "weightBefore": 7.65,
-      "weightAfter": 7.48,
-      "weightChange": -0.17
+      "weightBefore": 7.48,
+      "weightAfter": 7.36,
+      "weightChange": -0.12
     },
     {
       "fundCode": "00981A",
@@ -1524,8 +1237,8 @@
       "sharesBefore": 20843000,
       "sharesAfter": 20843000,
       "shareChange": 0,
-      "weightBefore": 5.43,
-      "weightAfter": 5.34,
+      "weightBefore": 5.34,
+      "weightAfter": 5.25,
       "weightChange": -0.09
     },
     {
@@ -1537,9 +1250,9 @@
       "sharesBefore": 6155000,
       "sharesAfter": 6155000,
       "shareChange": 0,
-      "weightBefore": 1.16,
-      "weightAfter": 1.12,
-      "weightChange": -0.04
+      "weightBefore": 1.12,
+      "weightAfter": 1.1,
+      "weightChange": -0.02
     },
     {
       "fundCode": "00981A",
@@ -1550,22 +1263,9 @@
       "sharesBefore": 14258000,
       "sharesAfter": 14258000,
       "shareChange": 0,
-      "weightBefore": 0.86,
-      "weightAfter": 0.85,
-      "weightChange": -0.01
-    },
-    {
-      "fundCode": "00981A",
-      "symbol": "3264",
-      "name": "欣銓",
-      "industry": "",
-      "action": "權重調整",
-      "sharesBefore": 5027000,
-      "sharesAfter": 5027000,
-      "shareChange": 0,
-      "weightBefore": 0.3,
-      "weightAfter": 0.31,
-      "weightChange": 0.01
+      "weightBefore": 0.85,
+      "weightAfter": 0.89,
+      "weightChange": 0.04
     },
     {
       "fundCode": "00981A",
@@ -1576,9 +1276,9 @@
       "sharesBefore": 1224000,
       "sharesAfter": 1224000,
       "shareChange": 0,
-      "weightBefore": 3.18,
-      "weightAfter": 3.07,
-      "weightChange": -0.11
+      "weightBefore": 3.07,
+      "weightAfter": 3.02,
+      "weightChange": -0.05
     },
     {
       "fundCode": "00981A",
@@ -1589,9 +1289,9 @@
       "sharesBefore": 2639000,
       "sharesAfter": 2639000,
       "shareChange": 0,
-      "weightBefore": 4.76,
-      "weightAfter": 5.14,
-      "weightChange": 0.38
+      "weightBefore": 5.14,
+      "weightAfter": 5.19,
+      "weightChange": 0.05
     },
     {
       "fundCode": "00981A",
@@ -1602,21 +1302,21 @@
       "sharesBefore": 4539848,
       "sharesAfter": 4539848,
       "shareChange": 0,
-      "weightBefore": 2.55,
-      "weightAfter": 2.49,
-      "weightChange": -0.06
+      "weightBefore": 2.49,
+      "weightAfter": 2.45,
+      "weightChange": -0.04
     },
     {
       "fundCode": "00981A",
-      "symbol": "4979",
-      "name": "華星光",
+      "symbol": "3711",
+      "name": "日月光投控",
       "industry": "",
       "action": "權重調整",
-      "sharesBefore": 957000,
-      "sharesAfter": 957000,
+      "sharesBefore": 27417000,
+      "sharesAfter": 27417000,
       "shareChange": 0,
-      "weightBefore": 0.13,
-      "weightAfter": 0.12,
+      "weightBefore": 5.61,
+      "weightAfter": 5.6,
       "weightChange": -0.01
     },
     {
@@ -1628,21 +1328,21 @@
       "sharesBefore": 206900,
       "sharesAfter": 206900,
       "shareChange": 0,
-      "weightBefore": 0.92,
-      "weightAfter": 0.94,
-      "weightChange": 0.02
+      "weightBefore": 0.94,
+      "weightAfter": 0.92,
+      "weightChange": -0.02
     },
     {
       "fundCode": "00981A",
-      "symbol": "6187",
-      "name": "萬潤",
+      "symbol": "6191",
+      "name": "精成科",
       "industry": "",
       "action": "權重調整",
-      "sharesBefore": 121000,
-      "sharesAfter": 121000,
+      "sharesBefore": 3921000,
+      "sharesAfter": 3921000,
       "shareChange": 0,
-      "weightBefore": 0.03,
-      "weightAfter": 0.04,
+      "weightBefore": 0.11,
+      "weightAfter": 0.12,
       "weightChange": 0.01
     },
     {
@@ -1654,22 +1354,22 @@
       "sharesBefore": 2813000,
       "sharesAfter": 2813000,
       "shareChange": 0,
-      "weightBefore": 4.39,
-      "weightAfter": 4.75,
-      "weightChange": 0.36
+      "weightBefore": 4.75,
+      "weightAfter": 4.67,
+      "weightChange": -0.08
     },
     {
       "fundCode": "00981A",
-      "symbol": "6271",
-      "name": "同欣電",
+      "symbol": "6274",
+      "name": "台燿",
       "industry": "",
       "action": "權重調整",
-      "sharesBefore": 3510000,
-      "sharesAfter": 3510000,
+      "sharesBefore": 7342000,
+      "sharesAfter": 7342000,
       "shareChange": 0,
-      "weightBefore": 0.28,
-      "weightAfter": 0.29,
-      "weightChange": 0.01
+      "weightBefore": 1.86,
+      "weightAfter": 1.83,
+      "weightChange": -0.03
     },
     {
       "fundCode": "00981A",
@@ -1680,9 +1380,9 @@
       "sharesBefore": 482000,
       "sharesAfter": 482000,
       "shareChange": 0,
-      "weightBefore": 0.43,
-      "weightAfter": 0.44,
-      "weightChange": 0.01
+      "weightBefore": 0.44,
+      "weightAfter": 0.43,
+      "weightChange": -0.01
     },
     {
       "fundCode": "00981A",
@@ -1693,9 +1393,9 @@
       "sharesBefore": 1582561,
       "sharesAfter": 1582561,
       "shareChange": 0,
-      "weightBefore": 0.91,
-      "weightAfter": 0.89,
-      "weightChange": -0.02
+      "weightBefore": 0.89,
+      "weightAfter": 0.92,
+      "weightChange": 0.03
     },
     {
       "fundCode": "00981A",
@@ -1706,8 +1406,8 @@
       "sharesBefore": 1877000,
       "sharesAfter": 1877000,
       "shareChange": 0,
-      "weightBefore": 1.14,
-      "weightAfter": 1.12,
+      "weightBefore": 1.12,
+      "weightAfter": 1.1,
       "weightChange": -0.02
     },
     {
@@ -1719,9 +1419,9 @@
       "sharesBefore": 981000,
       "sharesAfter": 981000,
       "shareChange": 0,
-      "weightBefore": 0.47,
-      "weightAfter": 0.48,
-      "weightChange": 0.01
+      "weightBefore": 0.48,
+      "weightAfter": 0.5,
+      "weightChange": 0.02
     },
     {
       "fundCode": "00982A",
@@ -1732,9 +1432,22 @@
       "sharesBefore": 1609000,
       "sharesAfter": 1609000,
       "shareChange": 0,
-      "weightBefore": 8.64,
-      "weightAfter": 8.47,
-      "weightChange": -0.17
+      "weightBefore": 8.47,
+      "weightAfter": 8.82,
+      "weightChange": 0.35
+    },
+    {
+      "fundCode": "00982A",
+      "symbol": "2383",
+      "name": "台光電",
+      "industry": "",
+      "action": "權重調整",
+      "sharesBefore": 369000,
+      "sharesAfter": 369000,
+      "shareChange": 0,
+      "weightBefore": 3.66,
+      "weightAfter": 3.61,
+      "weightChange": -0.05
     },
     {
       "fundCode": "00982A",
@@ -1745,9 +1458,9 @@
       "sharesBefore": 957000,
       "sharesAfter": 957000,
       "shareChange": 0,
-      "weightBefore": 8.74,
-      "weightAfter": 9.06,
-      "weightChange": 0.32
+      "weightBefore": 9.06,
+      "weightAfter": 9.1,
+      "weightChange": 0.04
     },
     {
       "fundCode": "00982A",
@@ -1758,9 +1471,9 @@
       "sharesBefore": 270000,
       "sharesAfter": 270000,
       "shareChange": 0,
-      "weightBefore": 2.94,
-      "weightAfter": 2.88,
-      "weightChange": -0.06
+      "weightBefore": 2.88,
+      "weightAfter": 2.87,
+      "weightChange": -0.01
     },
     {
       "fundCode": "00982A",
@@ -1771,9 +1484,9 @@
       "sharesBefore": 470000,
       "sharesAfter": 470000,
       "shareChange": 0,
-      "weightBefore": 3.03,
-      "weightAfter": 2.97,
-      "weightChange": -0.06
+      "weightBefore": 2.97,
+      "weightAfter": 2.93,
+      "weightChange": -0.04
     },
     {
       "fundCode": "00982A",
@@ -1784,9 +1497,9 @@
       "sharesBefore": 7059000,
       "sharesAfter": 7059000,
       "shareChange": 0,
-      "weightBefore": 10.04,
-      "weightAfter": 9.95,
-      "weightChange": -0.09
+      "weightBefore": 9.95,
+      "weightAfter": 9.8,
+      "weightChange": -0.15
     },
     {
       "fundCode": "00982A",
@@ -1797,9 +1510,9 @@
       "sharesBefore": 1330000,
       "sharesAfter": 1330000,
       "shareChange": 0,
-      "weightBefore": 5.22,
-      "weightAfter": 5.16,
-      "weightChange": -0.06
+      "weightBefore": 5.16,
+      "weightAfter": 5.12,
+      "weightChange": -0.04
     },
     {
       "fundCode": "00982A",
@@ -1810,9 +1523,9 @@
       "sharesBefore": 4018000,
       "sharesAfter": 4018000,
       "shareChange": 0,
-      "weightBefore": 5.84,
-      "weightAfter": 5.92,
-      "weightChange": 0.08
+      "weightBefore": 5.92,
+      "weightAfter": 5.86,
+      "weightChange": -0.06
     },
     {
       "fundCode": "00982A",
@@ -1823,10 +1536,16 @@
       "sharesBefore": 301000,
       "sharesAfter": 301000,
       "shareChange": 0,
-      "weightBefore": 3.07,
-      "weightAfter": 3.32,
-      "weightChange": 0.25
+      "weightBefore": 3.32,
+      "weightAfter": 3.27,
+      "weightChange": -0.05
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "code": "00980A",
+      "source": "https://www.nomurafunds.com.tw/API/ETFAPI/api/Fund/GetFundAssets",
+      "message": "HTTP Error 502: Bad Gateway"
+    }
+  ]
 }
